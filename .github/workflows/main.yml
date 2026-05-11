@@ -1,4 +1,4 @@
-nama: DHIKO
+nama: Fai
 pada:
   pengiriman_alur_kerja:
 Pekerjaan:
@@ -42,11 +42,11 @@ Pekerjaan:
           $securePass = ConvertTo-SecureString $password -AsPlainText -Force
           New-LocalUser -Name "DHIKO" -Password $securePass -AccountNeverExpires
           Add-LocalGroupMember -Group "Administrators" -Member "DHIKO"
-          Add-LocalGroupMember -Group "Remote Desktop Users" -Member "DHIKO"
+          Add-LocalGroupMember -Group "Remote Desktop Users" -Member "Fai"
           
           echo "RDP_CREDS=Pengguna: DHIKO | Kata Sandi: $password" >> $env:GITHUB_ENV
           
-          jika (-bukan (Get-LocalUser -Name "DHIKO")) {
+          jika (-bukan (Get-LocalUser -Name "Fai")) {
               Write-Error "Pembuatan pengguna gagal"
               keluar 1
           }
