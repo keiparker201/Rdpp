@@ -6,7 +6,7 @@ Pekerjaan:
     berjalan di: windows-latest
     waktu habis-menit: 3600
     tangga:
-      - nama: Konfigurasi Pengaturan RDP Inti
+      -nama: Fai 
         jalankan: |
           # Aktifkan Remote Desktop dan nonaktifkan Otentikasi Tingkat Jaringan (jika diperlukan)
           Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' `
